@@ -1,42 +1,42 @@
 Project Title: Comprehensive HR Management System in Django
   
-Project Overview
+##   Project Overview
 This project is a Comprehensive HR Management System designed to automate and streamline various human resources functions within an organization. Built using Django, this system provides functionalities that include employee management, leave management, attendance tracking, performance reviews, training management, and document management. This system is meant for organizations seeking to centralize HR processes, enhance employee experience, and optimize time spent on administrative tasks.
 
-Key Stakeholders
+## Key Stakeholders
   
-##Employees:
+# Employees:
 
 They are the primary users who will interact with the system for functionalities like applying for leave, viewing leave and attendance records, and accessing training resources.
 Benefits include enhanced transparency, ease of use, and self-service access to personal records and HR-related information.
   
-##HR Personnel:
+# ##HR Personnel:
 
 HR personnel will use the system to manage employee records, approve leave, track attendance, and evaluate performance.
 They will benefit from a streamlined workflow, reduced administrative burden, and improved record-keeping accuracy.
   
-##Managers:
+# ##Managers:
 
 Managers will use the system to approve or reject employee leave requests, conduct performance reviews, and monitor attendance.
 This system enables managers to access data and insights that aid in evaluating employee performance and making data-driven decisions.
 
 
-Increased Efficiency:
+## Increased Efficiency:
 
 The system automates repetitive HR tasks, allowing HR personnel to focus on strategic functions rather than time-consuming administrative tasks.
 Automation reduces human error and accelerates processes like attendance logging, leave management, and employee evaluations.
 
-Enhanced Data Transparency and Accessibility:
+## Enhanced Data Transparency and Accessibility:
 
 With all HR data consolidated in one place, employees, HR personnel, and managers can access relevant information quickly and easily.
 Employees have the autonomy to access their own records, improving transparency and trust in HR processes.
 
-Data-Driven Decision Making:
+## Data-Driven Decision Making:
 
 Managers and HR personnel can view insights into employee attendance trends, performance, and enabling them to make data-backed decisions.
 Senior management gains access to summarized reports, helping in evaluating workforce efficiency and areas needing improvement.
 
-Improved Employee Engagement and Satisfaction:
+## Improved Employee Engagement and Satisfaction:
 
 Providing employees with direct access to their information and the ability to apply for leave or check attendance history enhances satisfaction and engagement.
 Training and development tracking contributes to career development, making employees feel valued and supported.
