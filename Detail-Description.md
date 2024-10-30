@@ -5,17 +5,17 @@ This project is a Comprehensive HR Management System designed to automate and st
 
 ## Key Stakeholders
   
-# Employees:
+### Employees:
 
 They are the primary users who will interact with the system for functionalities like applying for leave, viewing leave and attendance records, and accessing training resources.
 Benefits include enhanced transparency, ease of use, and self-service access to personal records and HR-related information.
   
-# ##HR Personnel:
+### HR Personnel:
 
 HR personnel will use the system to manage employee records, approve leave, track attendance, and evaluate performance.
 They will benefit from a streamlined workflow, reduced administrative burden, and improved record-keeping accuracy.
   
-# ##Managers:
+### Managers:
 
 Managers will use the system to approve or reject employee leave requests, conduct performance reviews, and monitor attendance.
 This system enables managers to access data and insights that aid in evaluating employee performance and making data-driven decisions.
