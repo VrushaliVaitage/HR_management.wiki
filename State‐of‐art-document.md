@@ -14,8 +14,11 @@ Data Layer: SQLite (for development) and PostgreSQL (for production) databases.
 
 ## Technological Stack
 Backend: Django (Python)
+
 Frontend: HTML, CSS, Bootstrap (for styling)
+
 Database: SQLite/PostgreSQL
+
 Libraries: Django’s built-in authentication and ORM tools.
 
 ## Core Functionalities
@@ -25,17 +28,23 @@ Attendance Tracking: Log and view daily attendance for employees.
 
 ##User Roles and Access Control
 Admin/HR: Full access to manage all features.
+
 Manager: Limited access to approve leave and review attendance.
+
 Employee: Access to their own records and leave applications.
 
 ##Design Considerations
 Data Security: Role-based access to protect sensitive information.
+
 Scalability: Designed to grow with the organization.
+
 User Experience: Intuitive UI for ease of use.
 
 ## Database Design
 Employee Model: Stores personal and job-related information.
+
 Leave Model: Manages leave requests and statuses.
+
 Attendance Model: Tracks daily attendance for employees.
 
 ## Workflow and User Interactions
